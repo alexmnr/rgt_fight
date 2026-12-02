@@ -1,0 +1,136 @@
+{
+  "format": "rgt-choreography-project",
+  "version": 1,
+  "robots": [
+    {
+      "name": "ur20",
+      "joints": [
+        "ur20_shoulder_pan_joint",
+        "ur20_shoulder_lift_joint",
+        "ur20_elbow_joint",
+        "ur20_wrist_1_joint",
+        "ur20_wrist_2_joint",
+        "ur20_wrist_3_joint"
+      ]
+    },
+    {
+      "name": "nex10",
+      "joints": [
+        "nex10_joint_1",
+        "nex10_joint_2",
+        "nex10_joint_3",
+        "nex10_joint_4",
+        "nex10_joint_5",
+        "nex10_joint_6"
+      ]
+    }
+  ],
+  "scene": {
+    "package": "rgt_manager",
+    "config": "config.yaml",
+    "urdf": "rgt.xacro",
+    "config_sha256": "eea2c8714ab198bf4ceb4147e812f87611e60332f3780a6bd08a5b697d8a8d2f",
+    "urdf_sha256": "465c661014045af93076f40c68a9505828e4429d5e19987c4e496e82bde4e583",
+    "attachments": {
+      "lightsaber_blue": "nex10",
+      "lightsaber_red": "ur20"
+    }
+  },
+  "keyframes": [
+    {
+      "time": 0,
+      "label": "Ready",
+      "stop": true,
+      "positions": {
+        "ur20_shoulder_pan_joint": 0.0,
+        "ur20_shoulder_lift_joint": -1.57,
+        "ur20_elbow_joint": 1.57,
+        "ur20_wrist_1_joint": -1.57,
+        "ur20_wrist_2_joint": -1.57,
+        "ur20_wrist_3_joint": 0.0,
+        "nex10_joint_1": 0.0,
+        "nex10_joint_2": 0.0,
+        "nex10_joint_3": 0.0,
+        "nex10_joint_4": 0.0,
+        "nex10_joint_5": 0.0,
+        "nex10_joint_6": 0.0
+      }
+    },
+    {
+      "time": 0.7,
+      "label": "Exchange",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": 0.18,
+        "ur20_shoulder_lift_joint": -1.48,
+        "ur20_elbow_joint": 1.75,
+        "ur20_wrist_1_joint": -1.48,
+        "ur20_wrist_2_joint": -1.3900000000000001,
+        "ur20_wrist_3_joint": 0.09,
+        "nex10_joint_1": -0.18,
+        "nex10_joint_2": -0.09,
+        "nex10_joint_3": -0.18,
+        "nex10_joint_4": -0.09,
+        "nex10_joint_5": -0.18,
+        "nex10_joint_6": -0.09
+      }
+    },
+    {
+      "time": 1.8,
+      "label": "Reply",
+      "stop": true,
+      "positions": {
+        "ur20_shoulder_pan_joint": -0.12,
+        "ur20_shoulder_lift_joint": -1.6300000000000001,
+        "ur20_elbow_joint": 1.4500000000000002,
+        "ur20_wrist_1_joint": -1.6300000000000001,
+        "ur20_wrist_2_joint": -1.69,
+        "ur20_wrist_3_joint": -0.06,
+        "nex10_joint_1": 0.12,
+        "nex10_joint_2": 0.06,
+        "nex10_joint_3": 0.12,
+        "nex10_joint_4": 0.06,
+        "nex10_joint_5": 0.12,
+        "nex10_joint_6": 0.06
+      }
+    },
+    {
+      "time": 2.3,
+      "label": "Hold",
+      "stop": true,
+      "positions": {
+        "ur20_shoulder_pan_joint": -0.12,
+        "ur20_shoulder_lift_joint": -1.6300000000000001,
+        "ur20_elbow_joint": 1.4500000000000002,
+        "ur20_wrist_1_joint": -1.6300000000000001,
+        "ur20_wrist_2_joint": -1.69,
+        "ur20_wrist_3_joint": -0.06,
+        "nex10_joint_1": 0.12,
+        "nex10_joint_2": 0.06,
+        "nex10_joint_3": 0.12,
+        "nex10_joint_4": 0.06,
+        "nex10_joint_5": 0.12,
+        "nex10_joint_6": 0.06
+      }
+    },
+    {
+      "time": 3,
+      "label": "Return",
+      "stop": true,
+      "positions": {
+        "ur20_shoulder_pan_joint": 0.0,
+        "ur20_shoulder_lift_joint": -1.57,
+        "ur20_elbow_joint": 1.57,
+        "ur20_wrist_1_joint": -1.57,
+        "ur20_wrist_2_joint": -1.57,
+        "ur20_wrist_3_joint": 0.0,
+        "nex10_joint_1": 0.0,
+        "nex10_joint_2": 0.0,
+        "nex10_joint_3": 0.0,
+        "nex10_joint_4": 0.0,
+        "nex10_joint_5": 0.0,
+        "nex10_joint_6": 0.0
+      }
+    }
+  ]
+}

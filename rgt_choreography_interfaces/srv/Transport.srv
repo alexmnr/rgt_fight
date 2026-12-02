@@ -1,0 +1,7 @@
+# command: play, pause, seek, reset, speed. value: seconds for seek, factor for speed.
+string command
+float64 value
+---
+bool success
+string error
+Status status

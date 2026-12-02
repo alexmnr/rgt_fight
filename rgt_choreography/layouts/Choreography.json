@@ -1,0 +1,822 @@
+{
+  "configById": {
+    "3D!cell": {
+      "cameraState": {
+        "perspective": true,
+        "distance": 2.997805080956994,
+        "phi": 55.305176963160484,
+        "thetaOffset": -83.17984821354663,
+        "targetOffset": [
+          -0.12742804349635967,
+          -0.01889045102457106,
+          0.14996497304463632
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "fovy": 45,
+        "near": 0.1,
+        "far": 5000
+      },
+      "followMode": "follow-none",
+      "scene": {
+        "transforms": {
+          "showLabel": false,
+          "axisSize": 0.1,
+          "lineWidth": 0,
+          "visible": false,
+          "offsetReferenceFrame": "parent",
+          "labelSize": 0.01,
+          "editable": false
+        },
+        "meshUpAxis": "z_up",
+        "ignoreColladaUpAxis": false
+      },
+      "transforms": {
+        "frame:ft_frame": {
+          "visible": false
+        },
+        "frame:flange": {
+          "visible": false
+        },
+        "frame:wrist_3_link": {
+          "visible": false
+        },
+        "frame:wrist_2_link": {
+          "visible": false
+        },
+        "frame:wrist_1_link": {
+          "visible": false
+        },
+        "frame:forearm_link": {
+          "visible": false
+        },
+        "frame:upper_arm_link": {
+          "visible": false
+        },
+        "frame:shoulder_link": {
+          "visible": false
+        },
+        "frame:base_link_inertia": {
+          "visible": false
+        },
+        "frame:tool0_controller": {
+          "visible": false
+        },
+        "frame:base": {
+          "visible": false
+        },
+        "frame:base_link": {
+          "visible": false
+        },
+        "frame:world": {
+          "visible": false
+        },
+        "frame:tool0": {
+          "visible": false
+        },
+        "frame:bed_frame": {
+          "visible": true
+        },
+        "frame:ref": {
+          "visible": true
+        },
+        "frame:nex10_link_0": {
+          "visible": false
+        },
+        "frame:nex10_link_1": {
+          "visible": false
+        },
+        "frame:nex10_link_2": {
+          "visible": false
+        },
+        "frame:nex10_link_3": {
+          "visible": false
+        },
+        "frame:nex10_link_4": {
+          "visible": false
+        },
+        "frame:nex10_link_5": {
+          "visible": false
+        },
+        "frame:nex10_link_6": {
+          "visible": false
+        },
+        "frame:nex10_flange": {
+          "visible": false
+        },
+        "frame:nex10_tool0": {
+          "visible": false
+        },
+        "frame:link_0": {
+          "visible": false
+        },
+        "frame:link_1": {
+          "visible": false
+        },
+        "frame:link_2": {
+          "visible": false
+        },
+        "frame:link_3": {
+          "visible": false
+        },
+        "frame:link_4": {
+          "visible": false
+        },
+        "frame:link_5": {
+          "visible": false
+        },
+        "frame:link_6": {
+          "visible": false
+        },
+        "frame:nex10_base_link": {
+          "visible": false
+        },
+        "frame:ur20_base_link": {
+          "visible": false
+        },
+        "frame:ur20_base": {
+          "visible": false
+        },
+        "frame:ur20_base_link_inertia": {
+          "visible": false
+        },
+        "frame:ur20_shoulder_link": {
+          "visible": false
+        },
+        "frame:ur20_upper_arm_link": {
+          "visible": false
+        },
+        "frame:ur20_forearm_link": {
+          "visible": false
+        },
+        "frame:ur20_wrist_1_link": {
+          "visible": false
+        },
+        "frame:ur20_wrist_2_link": {
+          "visible": false
+        },
+        "frame:ur20_wrist_3_link": {
+          "visible": false
+        },
+        "frame:ur20_flange": {
+          "visible": false
+        },
+        "frame:ur20_tool0": {
+          "visible": false
+        },
+        "frame:ur20_ft_frame": {
+          "visible": false
+        },
+        "frame:nex11_tool0": {
+          "visible": false
+        },
+        "frame:nex11_flange": {
+          "visible": false
+        },
+        "frame:nex11_link_6": {
+          "visible": false
+        },
+        "frame:nex11_link_5": {
+          "visible": false
+        },
+        "frame:nex11_link_4": {
+          "visible": false
+        },
+        "frame:nex11_link_3": {
+          "visible": false
+        },
+        "frame:nex11_link_2": {
+          "visible": false
+        },
+        "frame:nex11_link_1": {
+          "visible": false
+        },
+        "frame:nex11_link_0": {
+          "visible": false
+        },
+        "frame:nex11_base_link": {
+          "visible": false
+        },
+        "frame:ur20_probing_point_1": {
+          "visible": false
+        },
+        "frame:ur20_probing_point_2": {
+          "visible": false
+        },
+        "frame:ur20_probing_point_3": {
+          "visible": false
+        },
+        "frame:ur20_probing_point_4": {
+          "visible": false
+        },
+        "frame:ur20_probing_point_5": {
+          "visible": false
+        },
+        "frame:ur20_probing_point_6": {
+          "visible": false
+        },
+        "frame:ur20_probing_point_corner": {
+          "visible": false
+        },
+        "frame:ur20_probing_point_center": {
+          "visible": false
+        },
+        "frame:ur20_probe": {
+          "visible": true
+        },
+        "frame:tc_1_reference": {
+          "visible": false
+        },
+        "frame:ur20_bottom_probe": {
+          "visible": false
+        },
+        "frame:ur20_side_probe": {
+          "visible": false
+        },
+        "frame:tool_changer_reference": {
+          "visible": false
+        },
+        "frame:tc_2_reference": {
+          "visible": false
+        },
+        "frame:table_center": {
+          "visible": false
+        },
+        "frame:ft_sensor": {
+          "visible": false
+        },
+        "frame:nex10_ft_sensor": {
+          "visible": false
+        },
+        "frame:nex10_bottom_probe": {
+          "visible": false
+        },
+        "frame:nex10_tc_2_reference": {
+          "visible": false
+        },
+        "frame:nex10_side_probe": {
+          "visible": false
+        },
+        "frame:nex10_probing_point_corner": {
+          "visible": false
+        },
+        "frame:nex10_probing_point_center": {
+          "visible": false
+        },
+        "frame:nex10_tc_master_reference": {
+          "visible": true
+        },
+        "frame:cam_watch_link": {
+          "visible": false
+        },
+        "frame:cam_watch_aligned_depth_to_infra1_frame": {
+          "visible": false
+        },
+        "frame:cam_watch_infra1_optical_frame": {
+          "visible": false
+        },
+        "frame:cam_watch_color_frame": {
+          "visible": false
+        },
+        "frame:cam_watch_color_optical_frame": {
+          "visible": false
+        },
+        "frame:cam_watch_infra1_frame": {
+          "visible": false
+        },
+        "frame:cam_watch_infra2_frame": {
+          "visible": false
+        },
+        "frame:cam_watch_infra2_optical_frame": {
+          "visible": false
+        },
+        "frame:ur20_tc_2_reference": {
+          "visible": false
+        },
+        "frame:ur20_tc_1_reference": {
+          "visible": false
+        },
+        "frame:ur20_tc_hook": {
+          "visible": false
+        },
+        "frame:test": {
+          "visible": false
+        },
+        "frame:nex10_tc_hook": {
+          "visible": false
+        },
+        "frame:nex10_tc_1_reference": {
+          "visible": false
+        },
+        "frame:panda_link0": {
+          "visible": true
+        },
+        "frame:link_7": {
+          "visible": false
+        },
+        "frame:link_8": {
+          "visible": false
+        },
+        "frame:panda_base_link": {
+          "visible": false
+        },
+        "frame:panda_link_0": {
+          "visible": false
+        },
+        "frame:panda_link_1": {
+          "visible": false
+        },
+        "frame:panda_link_2": {
+          "visible": false
+        },
+        "frame:panda_link_3": {
+          "visible": false
+        },
+        "frame:panda_link_4": {
+          "visible": false
+        },
+        "frame:panda_link_5": {
+          "visible": false
+        },
+        "frame:panda_link_6": {
+          "visible": false
+        },
+        "frame:panda_link_7": {
+          "visible": false
+        },
+        "frame:panda_link_8": {
+          "visible": false
+        },
+        "frame:panda_flange": {
+          "visible": false
+        },
+        "frame:panda_tool0": {
+          "visible": false
+        },
+        "frame:nex10_tc_master": {
+          "visible": false
+        },
+        "frame:tc_tray_1_connector": {
+          "visible": false
+        },
+        "frame:sander": {
+          "visible": false
+        },
+        "frame:tc_tray_2_connector": {
+          "visible": false
+        },
+        "frame:grinder": {
+          "visible": false
+        },
+        "frame:tc_tray_1": {
+          "visible": false
+        },
+        "frame:tc_tray_2": {
+          "visible": false
+        },
+        "frame:ur20_tc_master": {
+          "visible": false
+        },
+        "frame:nex10_mount_point": {
+          "visible": false
+        },
+        "frame:ur20_mount_point": {
+          "visible": false
+        },
+        "frame:sander_tooltip": {
+          "visible": false
+        },
+        "frame:nex10_tc_connector": {
+          "visible": false
+        },
+        "frame:nex10_tray_1": {
+          "visible": false
+        },
+        "frame:nex10_tray_1_tc_connector": {
+          "visible": false
+        },
+        "frame:nex10_tray_2": {
+          "visible": false
+        },
+        "frame:nex10_tray_2_tc_connector": {
+          "visible": false
+        },
+        "frame:ur20_tc_connector": {
+          "visible": false
+        },
+        "frame:ur20_tray_1": {
+          "visible": false
+        },
+        "frame:ur20_tray_1_tc_connector": {
+          "visible": false
+        },
+        "frame:ur20_tray_2": {
+          "visible": false
+        },
+        "frame:ur20_tray_2_tc_connector": {
+          "visible": false
+        },
+        "frame:grinder_tooltip": {
+          "visible": false
+        },
+        "frame:follower_reference": {
+          "visible": false
+        },
+        "frame:panda_mount_point": {
+          "visible": false
+        },
+        "frame:ur20_space_panda_reference": {
+          "visible": false
+        },
+        "frame:panda_space_panda_reference": {
+          "visible": true
+        },
+        "frame:cam_watch_depth_frame": {
+          "visible": false
+        },
+        "frame:cam_watch_depth_optical_frame": {
+          "visible": false
+        },
+        "frame:ur20_calibration_tool": {
+          "visible": false
+        },
+        "frame:ur20_tray_3": {
+          "visible": false
+        },
+        "frame:ur20_tray_3_tc_connector": {
+          "visible": false
+        },
+        "frame:gelsight_vision": {
+          "visible": false
+        },
+        "frame:gelsight_tooltip": {
+          "visible": false
+        },
+        "frame:camera_focus": {
+          "visible": false
+        },
+        "frame:nex10_tray_3": {
+          "visible": false
+        },
+        "frame:nex10_tray_3_tc_connector": {
+          "visible": false
+        },
+        "frame:nex10_calibration_tool": {
+          "visible": false
+        },
+        "frame:table": {
+          "visible": false
+        },
+        "frame:leader_reference": {
+          "visible": false
+        },
+        "frame:panda_ft_frame": {
+          "visible": true
+        },
+        "frame:": {
+          "visible": false
+        },
+        "frame:gelsight_vision_d555_link": {
+          "visible": false
+        },
+        "frame:gelsight_vision_d555_color_frame": {
+          "visible": false
+        },
+        "frame:gelsight_vision_d555_color_optical_frame": {
+          "visible": false
+        },
+        "frame:gelsight_vision_d555_depth_frame": {
+          "visible": false
+        },
+        "frame:gelsight_vision_d555_depth_optical_frame": {
+          "visible": false
+        },
+        "frame:plate": {
+          "visible": false
+        },
+        "frame:ur20_tray_4": {
+          "visible": false
+        },
+        "frame:ur20_tray_4_tc_connector": {
+          "visible": false
+        },
+        "frame:mount_point": {
+          "visible": false
+        },
+        "frame:gripper": {
+          "visible": false
+        },
+        "frame:robotiq_85_base_link": {
+          "visible": false
+        },
+        "frame:robotiq_85_left_inner_knuckle_link": {
+          "visible": false
+        },
+        "frame:robotiq_85_left_knuckle_link": {
+          "visible": false
+        },
+        "frame:nex10_tray_4": {
+          "visible": false
+        },
+        "frame:nex10_tray_4_tc_connector": {
+          "visible": false
+        },
+        "frame:ur20_tray_8_tc_connector": {
+          "visible": false
+        },
+        "frame:ur20_tray_8": {
+          "visible": false
+        },
+        "frame:tool_side_cam_link": {
+          "visible": false
+        },
+        "frame:gripper_tcp": {
+          "visible": false
+        },
+        "frame:nex10_tray_5": {
+          "visible": false
+        },
+        "frame:nex10_tray_5_tc_connector": {
+          "visible": false
+        },
+        "frame:ur20_tray_5": {
+          "visible": false
+        },
+        "frame:ur20_tray_5_tc_connector": {
+          "visible": false
+        },
+        "frame:ur20_tray_6": {
+          "visible": false
+        },
+        "frame:ur20_tray_6_tc_connector": {
+          "visible": false
+        },
+        "frame:ur20_tray_7": {
+          "visible": false
+        },
+        "frame:ur20_tray_7_tc_connector": {
+          "visible": false
+        },
+        "frame:robotiq_85_right_inner_knuckle_link": {
+          "visible": false
+        },
+        "frame:robotiq_85_right_knuckle_link": {
+          "visible": false
+        },
+        "frame:robotiq_85_left_finger_link": {
+          "visible": false
+        },
+        "frame:robotiq_85_left_finger_tip_link": {
+          "visible": false
+        },
+        "frame:robotiq_85_right_finger_link": {
+          "visible": false
+        },
+        "frame:robotiq_85_right_finger_tip_link": {
+          "visible": false
+        },
+        "frame:workpiece": {
+          "visible": false
+        },
+        "frame:nex10_ft_frame": {
+          "visible": false
+        },
+        "frame:tool_side_cam_aligned_depth_to_infra1_frame": {
+          "visible": false
+        },
+        "frame:tool_side_cam_infra1_optical_frame": {
+          "visible": false
+        },
+        "frame:tool_side_cam_color_frame": {
+          "visible": false
+        },
+        "frame:tool_side_cam_color_optical_frame": {
+          "visible": false
+        },
+        "frame:tool_side_cam_depth_frame": {
+          "visible": false
+        },
+        "frame:tool_side_cam_depth_optical_frame": {
+          "visible": false
+        },
+        "frame:tool_side_cam_infra1_frame": {
+          "visible": false
+        },
+        "frame:tool_side_cam_infra2_frame": {
+          "visible": false
+        },
+        "frame:tool_side_cam_infra2_optical_frame": {
+          "visible": false
+        }
+      },
+      "topics": {
+        "/robot_description": {
+          "visible": false,
+          "displayMode": "visual"
+        },
+        "/move_base_simple/goal": {
+          "visible": false
+        },
+        "/tcp_pose_broadcaster/pose": {
+          "visible": false
+        },
+        "/real_robot/servo_node/pose_target_cmds": {
+          "visible": false
+        },
+        "/real_robot/display_contacts": {
+          "visible": true
+        },
+        "/cam_watch/infra1/camera_info": {
+          "visible": false
+        },
+        "/cam_watch/color/camera_info": {
+          "visible": false
+        },
+        "/visualization_marker": {
+          "visible": true
+        },
+        "/bed_side_cam/cam_watch/aligned_depth_to_color/camera_info": {
+          "visible": false
+        }
+      },
+      "layers": {
+        "b2dc9104-91d5-4a57-b2e7-21107517740d": {
+          "controlMode": "transforms",
+          "jointStatesTopic": "/nex10/joint_states",
+          "displayMode": "auto",
+          "showAxis": false,
+          "axisScale": 1,
+          "showOutlines": false,
+          "opacity": 1,
+          "visible": true,
+          "instanceId": "b2dc9104-91d5-4a57-b2e7-21107517740d",
+          "layerId": "foxglove.Urdf",
+          "label": "NEX10",
+          "sourceType": "topic",
+          "url": "",
+          "filePath": "",
+          "parameter": "",
+          "topic": "/nex10/robot_description",
+          "framePrefix": "",
+          "order": 1,
+          "links": {
+            "nex10_link_3": {
+              "visible": true
+            },
+            "nex10_link_1": {
+              "visible": true
+            },
+            "nex10_link_5": {
+              "visible": true
+            },
+            "nex10_link_6": {
+              "visible": true
+            },
+            "nex10_flange": {
+              "visible": true
+            },
+            "nex10_tool0": {
+              "visible": true
+            },
+            "nex10_link_0": {
+              "visible": true
+            }
+          }
+        },
+        "34fb8ac0-7bd1-4ad8-91e9-3e8e24e3948f": {
+          "controlMode": "transforms",
+          "jointStatesTopic": "",
+          "displayMode": "auto",
+          "showAxis": false,
+          "axisScale": 1,
+          "showOutlines": false,
+          "visible": true,
+          "instanceId": "34fb8ac0-7bd1-4ad8-91e9-3e8e24e3948f",
+          "layerId": "foxglove.Urdf",
+          "label": "UR20",
+          "sourceType": "topic",
+          "url": "",
+          "filePath": "",
+          "parameter": "",
+          "topic": "/ur20/robot_description",
+          "framePrefix": "",
+          "order": 2,
+          "links": {
+            "ur20_wrist_3_link": {
+              "visible": true
+            }
+          },
+          "fallbackColor": "#ffffff",
+          "opacity": 1
+        },
+        "850b3fa4-f6b4-4ad8-ae4c-2dff11304aa3": {
+          "controlMode": "transforms",
+          "jointStatesTopic": "",
+          "displayMode": "auto",
+          "showAxis": false,
+          "axisScale": 1,
+          "showOutlines": false,
+          "visible": true,
+          "instanceId": "850b3fa4-f6b4-4ad8-ae4c-2dff11304aa3",
+          "layerId": "foxglove.Urdf",
+          "label": "RGT",
+          "sourceType": "topic",
+          "url": "",
+          "filePath": "",
+          "parameter": "",
+          "topic": "/rgt/robot_description",
+          "framePrefix": "",
+          "order": 4,
+          "links": {
+            "nex10_tray_1": {
+              "visible": true
+            },
+            "nex10_tray_2": {
+              "visible": true
+            },
+            "ur20_tray_1": {
+              "visible": true
+            },
+            "ur20_tray_2": {
+              "visible": true
+            },
+            "grinder": {
+              "visible": true
+            },
+            "sander": {
+              "visible": true
+            },
+            "nex10_tray_3": {
+              "visible": true
+            },
+            "world": {
+              "visible": true
+            },
+            "nex10_tc_master": {
+              "visible": true
+            },
+            "ur20_tray_3": {
+              "visible": true
+            },
+            "robotiq_arg2f_base_link": {
+              "visible": true
+            },
+            "gripper": {
+              "visible": true
+            },
+            "ur20_tc_master": {
+              "visible": true
+            },
+            "gelsight_vision": {
+              "visible": true
+            },
+            "table": {
+              "visible": true
+            },
+            "robotiq_arg2f_tcp": {
+              "visible": true
+            },
+            "nex10_tray_4": {
+              "visible": true
+            }
+          },
+          "opacity": 1
+        }
+      },
+      "publish": {
+        "type": "point",
+        "poseTopic": "/move_base_simple/goal",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26179939
+      },
+      "imageMode": {},
+      "synchronize": false,
+      "followTf": "world",
+      "fixedFrame": "world"
+    },
+    "rgt.rgt-choreography.RGT Choreography!editor": {}
+  },
+  "globalVariables": {},
+  "userNodes": {},
+  "playbackConfig": {
+    "speed": 1
+  },
+  "layout": {
+    "direction": "row",
+    "first": "3D!cell",
+    "second": "rgt.rgt-choreography.RGT Choreography!editor",
+    "splitPercentage": 60
+  }
+}
