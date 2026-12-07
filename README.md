@@ -86,6 +86,42 @@ create a new project from live metadata; mismatched scenes are rejected.
 
 ## Standalone playback
 
+### Existing UR20 and NEX10 mock launches
+
+Run these in separate sourced `ros2_jazzy` terminals. The script arguments select
+mock hardware for both robots and disable the external NEX10 force sensor.
+
+```zsh
+zsh /home/alex/rgt_desk/process_scripts/ur20.sh true
+zsh /home/alex/rgt_desk/process_scripts/nex10.sh true false
+ros2 run rgt_manager rgt_manager
+```
+
+If RGT Manager is already running with the same mock cell, use that instance.
+Start the player in a fourth sourced terminal:
+
+```zsh
+ros2 run rgt_choreography play \
+  /home/alex/ros2_ws/src/rgt_fight/rgt_choreography/examples/saber_exchange.playback.json \
+  --speed 1.0
+```
+
+The default trajectory mode reads the live mock descriptions and verifies both controllers'
+hardware type and claimed joints before making changes. It overrides the blue
+saber to NEX10 and the red saber to UR20, verifies their TF parents, calls both
+robot managers' Home services, and moves both robots to the file's first pose.
+It then sends position and velocity waypoints with a common start time to the
+two `joint_trajectory_controller/follow_joint_trajectory` actions. On success it
+homes both robots again and exits. On a trajectory failure or Ctrl+C it cancels
+outstanding goals and skips final homing. A Home service already in progress is
+managed by MoveIt and cannot be canceled by this player.
+
+Keep other motion clients idle during playback. The player detects competing
+trajectory goals and topic commands, but the existing controllers do not offer
+an exclusive ownership interface. This mode is for mock hardware only.
+
+### Dedicated forwarding-controller scene
+
 Stop the editor launch before starting another mode. For an entire headless cell:
 
 ```zsh
@@ -94,7 +130,7 @@ ros2 launch rgt_choreography playback.launch.py \
   speed:=1.0
 ```
 
-Playback launch defaults to `bridge:=false` and starts one command producer. It
+Playback launch selects `--mode forward`, defaults to `bridge:=false`, and starts one command producer. It
 remains running at the final pose until Ctrl+C. To use an existing mock scene,
 start this in one terminal:
 
@@ -107,7 +143,7 @@ Then, in another sourced container terminal:
 ```zsh
 ros2 run rgt_choreography play \
   /home/alex/ros2_ws/src/rgt_fight/rgt_choreography/examples/saber_exchange.playback.json \
-  --speed 1.0
+  --mode forward --speed 1.0
 ```
 
 `play` accepts **compiled playback JSON**. It shares the editor's evaluator,
@@ -203,6 +239,14 @@ python3 src/rgt_fight/rgt_choreography/test/integration_workflow.py \
   --verify-playback src/rgt_fight/rgt_choreography/examples/saber_exchange.playback.json
 ```
 
-Repository map: `rgt_choreography/` is the Python ROS package;
+With both existing mock bringups and RGT Manager running, the trajectory probe
+runs the example itself and checks both controllers' feedback, final home poses,
+and saber transforms:
+
+```zsh
+python3 src/rgt_fight/rgt_choreography/test/integration_trajectory.py
+```
+
+`rgt_choreography/` is the Python ROS package;
 `rgt_choreography_interfaces/` defines generated interfaces;
 `foxglove-extension/` contains the React panel and installable `.foxe`.

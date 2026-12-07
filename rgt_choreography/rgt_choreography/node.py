@@ -298,7 +298,6 @@ class ChoreographyNode(Node):
 
 def run(playback_file=None, speed=1.0, args=None):
     rclpy.init(args=args)
-    node = None
     try:
         with command_producer_lock():
             node = ChoreographyNode(playback_file, speed)
@@ -321,8 +320,8 @@ def play_main(args=None):
     parser = argparse.ArgumentParser(description='Play compiled JSON into the running mock cell')
     parser.add_argument('file')
     parser.add_argument('--speed', type=float, default=1.0)
-    parser.add_argument('--mode', choices=['forward', 'trajectory'], default='forward',
-                        help='forward for mock_scene.launch.py; trajectory for existing mock bringups')
+    parser.add_argument('--mode', choices=['trajectory', 'forward'], default='trajectory',
+                        help='trajectory (default) for existing mock bringups, or forward for mock_scene.launch.py')
     parsed = parser.parse_args(remove_ros_args(args=sys.argv if args is None else args)[1:])
     try:
         if parsed.mode == 'trajectory':

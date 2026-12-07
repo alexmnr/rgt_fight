@@ -15,5 +15,6 @@ def generate_launch_description():
             str(share('rgt_choreography') / 'launch/mock_scene.launch.py')),
             launch_arguments={'bridge': LaunchConfiguration('bridge')}.items()),
         Node(package='rgt_choreography', executable='play', output='screen',
-             arguments=[LaunchConfiguration('file'), '--speed', LaunchConfiguration('speed')]),
+             arguments=[LaunchConfiguration('file'), '--mode', 'forward',
+                        '--speed', LaunchConfiguration('speed')]),
     ])
