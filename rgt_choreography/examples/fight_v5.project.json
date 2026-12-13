@@ -1,0 +1,421 @@
+{
+  "format": "rgt-choreography-project",
+  "version": 1,
+  "robots": [
+    {
+      "name": "ur20",
+      "joints": [
+        "ur20_shoulder_pan_joint",
+        "ur20_shoulder_lift_joint",
+        "ur20_elbow_joint",
+        "ur20_wrist_1_joint",
+        "ur20_wrist_2_joint",
+        "ur20_wrist_3_joint"
+      ]
+    },
+    {
+      "name": "nex10",
+      "joints": [
+        "nex10_joint_1",
+        "nex10_joint_2",
+        "nex10_joint_3",
+        "nex10_joint_4",
+        "nex10_joint_5",
+        "nex10_joint_6"
+      ]
+    }
+  ],
+  "scene": {
+    "package": "rgt_manager",
+    "config": "config.yaml",
+    "urdf": "rgt.xacro",
+    "config_sha256": "eea2c8714ab198bf4ceb4147e812f87611e60332f3780a6bd08a5b697d8a8d2f",
+    "urdf_sha256": "465c661014045af93076f40c68a9505828e4429d5e19987c4e496e82bde4e583",
+    "attachments": {
+      "lightsaber_blue": "nex10",
+      "lightsaber_red": "ur20"
+    }
+  },
+  "keyframes": [
+    {
+      "time": 0,
+      "label": "Start",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": 0,
+        "ur20_shoulder_lift_joint": -1.57,
+        "ur20_elbow_joint": 1.57,
+        "ur20_wrist_1_joint": -1.57,
+        "ur20_wrist_2_joint": -1.57,
+        "ur20_wrist_3_joint": 0,
+        "nex10_joint_1": 0,
+        "nex10_joint_2": 0,
+        "nex10_joint_3": 0,
+        "nex10_joint_4": 0,
+        "nex10_joint_5": 0,
+        "nex10_joint_6": 0
+      }
+    },
+    {
+      "time": 2,
+      "label": "Ready",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": 0,
+        "ur20_shoulder_lift_joint": -1.9832478951367354,
+        "ur20_elbow_joint": 2.187017775106921,
+        "ur20_wrist_1_joint": -2.458149598868878,
+        "ur20_wrist_2_joint": -1.57,
+        "ur20_wrist_3_joint": 0,
+        "nex10_joint_1": -0.04336231428772254,
+        "nex10_joint_2": -0.4703626081920216,
+        "nex10_joint_3": -0.7184251391456177,
+        "nex10_joint_4": 0.1947873826822642,
+        "nex10_joint_5": 0.9777219554082047,
+        "nex10_joint_6": 0
+      }
+    },
+    {
+      "time": 4,
+      "label": "2",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": 0.6146777371001206,
+        "ur20_shoulder_lift_joint": -1.751410538586642,
+        "ur20_elbow_joint": 1.8288767739471985,
+        "ur20_wrist_1_joint": -2.3728244700659484,
+        "ur20_wrist_2_joint": -0.5995212997469659,
+        "ur20_wrist_3_joint": 0,
+        "nex10_joint_1": 1.0282060737415655,
+        "nex10_joint_2": -0.4743737392062305,
+        "nex10_joint_3": -0.03654066290301266,
+        "nex10_joint_4": 0.5011146126342946,
+        "nex10_joint_5": 0.4327460734134785,
+        "nex10_joint_6": 0
+      }
+    },
+    {
+      "time": 5,
+      "label": "2.5",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": -0.45907398250326104,
+        "ur20_shoulder_lift_joint": -2.084692540073207,
+        "ur20_elbow_joint": 2.2066537484354822,
+        "ur20_wrist_1_joint": -1.8267984336078582,
+        "ur20_wrist_2_joint": -0.5866223120899948,
+        "ur20_wrist_3_joint": -0.04848749720373709,
+        "nex10_joint_1": -0.028214269601515074,
+        "nex10_joint_2": 0.08322596608001975,
+        "nex10_joint_3": 0.08095604669578563,
+        "nex10_joint_4": 0.08587178387655407,
+        "nex10_joint_5": -0.08269838446298236,
+        "nex10_joint_6": 0
+      }
+    },
+    {
+      "time": 6,
+      "label": "3",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": -1.241733925712412,
+        "ur20_shoulder_lift_joint": -1.3383714464195187,
+        "ur20_elbow_joint": 1.822141203694247,
+        "ur20_wrist_1_joint": -1.9711725609293174,
+        "ur20_wrist_2_joint": -0.583318046677842,
+        "ur20_wrist_3_joint": -0.08383013844471994,
+        "nex10_joint_1": -0.7982413352916117,
+        "nex10_joint_2": 0.4896615933346851,
+        "nex10_joint_3": 0.10870408946617766,
+        "nex10_joint_4": -0.6444224210414042,
+        "nex10_joint_5": 0.8284755444815532,
+        "nex10_joint_6": 0
+      }
+    },
+    {
+      "time": 7,
+      "label": "4",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": -1.241733925712412,
+        "ur20_shoulder_lift_joint": -1.6375984683680325,
+        "ur20_elbow_joint": 1.7624704454263127,
+        "ur20_wrist_1_joint": -1.0036330463798393,
+        "ur20_wrist_2_joint": -1.790122748038292,
+        "ur20_wrist_3_joint": -1.7528649087295245,
+        "nex10_joint_1": -1.2295972729040698,
+        "nex10_joint_2": 0.128354910548182,
+        "nex10_joint_3": 0.2161226489788312,
+        "nex10_joint_4": 0.9869878558262274,
+        "nex10_joint_5": 0.007458499258649942,
+        "nex10_joint_6": 0.9666215039210357
+      }
+    },
+    {
+      "time": 8,
+      "label": "5",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": -0.14612058853906026,
+        "ur20_shoulder_lift_joint": -1.8236605819046636,
+        "ur20_elbow_joint": 1.7986422103743536,
+        "ur20_wrist_1_joint": -1.9362433365773553,
+        "ur20_wrist_2_joint": -1.57,
+        "ur20_wrist_3_joint": 0.10632807900375003,
+        "nex10_joint_1": -0.343018200051472,
+        "nex10_joint_2": -0.3579432836628197,
+        "nex10_joint_3": -0.21838647531208116,
+        "nex10_joint_4": 0.6542538954029422,
+        "nex10_joint_5": 0.7234744280890475,
+        "nex10_joint_6": 0
+      }
+    },
+    {
+      "time": 8.5,
+      "label": "6",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": -0.5460602073690761,
+        "ur20_shoulder_lift_joint": -1.7995357236433076,
+        "ur20_elbow_joint": 1.8107046395050401,
+        "ur20_wrist_1_joint": -1.9362433365773553,
+        "ur20_wrist_2_joint": -1.57,
+        "ur20_wrist_3_joint": 0.10632807900375003,
+        "nex10_joint_1": -1.0654375233673452,
+        "nex10_joint_2": -0.6173307994913113,
+        "nex10_joint_3": -0.8542235049187833,
+        "nex10_joint_4": 0.6542538954029422,
+        "nex10_joint_5": 0.7234744280890475,
+        "nex10_joint_6": 0
+      }
+    },
+    {
+      "time": 9.25,
+      "label": "7",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": 0.040105920881577696,
+        "ur20_shoulder_lift_joint": -1.356141933418035,
+        "ur20_elbow_joint": 1.716418194042948,
+        "ur20_wrist_1_joint": -2.3642619007902312,
+        "ur20_wrist_2_joint": -1.548458495071419,
+        "ur20_wrist_3_joint": 1.156065953948248,
+        "nex10_joint_1": -0.7742168465032113,
+        "nex10_joint_2": -0.24844534418218636,
+        "nex10_joint_3": -0.4234756498510707,
+        "nex10_joint_4": 0.2754006453374444,
+        "nex10_joint_5": 0.6436660369207327,
+        "nex10_joint_6": 1.6440109771434597
+      }
+    },
+    {
+      "time": 10,
+      "label": "8",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": 0.07107490855865632,
+        "ur20_shoulder_lift_joint": -1.9141721882116325,
+        "ur20_elbow_joint": 1.5897904833924679,
+        "ur20_wrist_1_joint": -2.3642619007902312,
+        "ur20_wrist_2_joint": -1.4402880895277093,
+        "ur20_wrist_3_joint": 1.7515471718363076,
+        "nex10_joint_1": -0.5222032383299169,
+        "nex10_joint_2": 0.2660824391716256,
+        "nex10_joint_3": 0.8520605960834824,
+        "nex10_joint_4": 0.15844453620295623,
+        "nex10_joint_5": 0.6436660369207327,
+        "nex10_joint_6": 1.6440109771434597
+      }
+    },
+    {
+      "time": 10.5,
+      "label": "9",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": 0.07107490855865632,
+        "ur20_shoulder_lift_joint": -1.9686163985775416,
+        "ur20_elbow_joint": 1.3438556083389412,
+        "ur20_wrist_1_joint": -2.3642619007902312,
+        "ur20_wrist_2_joint": -1.4402880895277093,
+        "ur20_wrist_3_joint": 1.7515471718363076,
+        "nex10_joint_1": -0.5222032383299169,
+        "nex10_joint_2": 0.31804418020480973,
+        "nex10_joint_3": 0.28744925918441333,
+        "nex10_joint_4": 0.15844453620295623,
+        "nex10_joint_5": 0.6436660369207327,
+        "nex10_joint_6": 1.6440111435868068
+      }
+    },
+    {
+      "time": 12,
+      "label": "10",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": 0.7460473974894077,
+        "ur20_shoulder_lift_joint": -1.3050438940186841,
+        "ur20_elbow_joint": 1.4818528148109709,
+        "ur20_wrist_1_joint": -1.193999266935723,
+        "ur20_wrist_2_joint": -0.8058821237331397,
+        "ur20_wrist_3_joint": -1.0279713778990622,
+        "nex10_joint_1": 0.6395847089025893,
+        "nex10_joint_2": 0.22431284196551976,
+        "nex10_joint_3": 0.047631197242570075,
+        "nex10_joint_4": 0.8213499095714221,
+        "nex10_joint_5": 0.6436660369207327,
+        "nex10_joint_6": -0.49538840917107463
+      }
+    },
+    {
+      "time": 13,
+      "label": "11",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": 0.5719337346360264,
+        "ur20_shoulder_lift_joint": -1.7556910214038974,
+        "ur20_elbow_joint": 2.060255168500379,
+        "ur20_wrist_1_joint": -2.309836053643148,
+        "ur20_wrist_2_joint": -1.8667356484868622,
+        "ur20_wrist_3_joint": 0.35092258364567,
+        "nex10_joint_1": -0.7500902843977693,
+        "nex10_joint_2": 0.6179477771152535,
+        "nex10_joint_3": 0.48541595479711963,
+        "nex10_joint_4": -0.9379946837052221,
+        "nex10_joint_5": 0.8212450939849086,
+        "nex10_joint_6": 1.271622695576239
+      }
+    },
+    {
+      "time": 14,
+      "label": "12",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": 0.13045293726510507,
+        "ur20_shoulder_lift_joint": -1.706610343673636,
+        "ur20_elbow_joint": 1.857167329489879,
+        "ur20_wrist_1_joint": -2.62603549741194,
+        "ur20_wrist_2_joint": -1.7986422103743536,
+        "ur20_wrist_3_joint": -0.4199512364013664,
+        "nex10_joint_1": 0.8716221938500698,
+        "nex10_joint_2": 0.14155980359427867,
+        "nex10_joint_3": 0.44899041764188513,
+        "nex10_joint_4": -0.4380945197234345,
+        "nex10_joint_5": 0.7770214765011436,
+        "nex10_joint_6": -0.18674427320826748
+      }
+    },
+    {
+      "time": 15,
+      "label": "13",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": 1.2330483111359252,
+        "ur20_shoulder_lift_joint": -2.0747378104765395,
+        "ur20_elbow_joint": 2.4084650164252794,
+        "ur20_wrist_1_joint": -2.718067364112663,
+        "ur20_wrist_2_joint": -1.6154719902418497,
+        "ur20_wrist_3_joint": 0.681750624200514,
+        "nex10_joint_1": -0.8291803135754633,
+        "nex10_joint_2": 0.4224952672365402,
+        "nex10_joint_3": 0.5148125617870641,
+        "nex10_joint_4": 0.9676748702610211,
+        "nex10_joint_5": 0.2941892437981915,
+        "nex10_joint_6": 1.7423508744311995
+      }
+    },
+    {
+      "time": 16.5,
+      "label": "14",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": 1.2330483111359252,
+        "ur20_shoulder_lift_joint": -2.0747378104765395,
+        "ur20_elbow_joint": 1.258960195935159,
+        "ur20_wrist_1_joint": -2.81099274408234,
+        "ur20_wrist_2_joint": -1.6163655035107898,
+        "ur20_wrist_3_joint": -0.5137701296399693,
+        "nex10_joint_1": -0.1398348265889657,
+        "nex10_joint_2": -0.39051493815242805,
+        "nex10_joint_3": 0.4815788321451361,
+        "nex10_joint_4": -1.069063806472579,
+        "nex10_joint_5": 0.9489110916133001,
+        "nex10_joint_6": 0.1795961670567544
+      }
+    },
+    {
+      "time": 18,
+      "label": "15",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": -0.42441880274606125,
+        "ur20_shoulder_lift_joint": -1.5279076898858215,
+        "ur20_elbow_joint": 1.2659885355681029,
+        "ur20_wrist_1_joint": -1.0677483563821968,
+        "ur20_wrist_2_joint": -1.435875823185097,
+        "ur20_wrist_3_joint": -0.14921671591282562,
+        "nex10_joint_1": 0.1349205036098002,
+        "nex10_joint_2": -0.04725071904841002,
+        "nex10_joint_3": -0.381852823406324,
+        "nex10_joint_4": -0.0033010351324694828,
+        "nex10_joint_5": 0.08678247624570783,
+        "nex10_joint_6": 0.08577727381815137
+      }
+    },
+    {
+      "time": 19,
+      "label": "16",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": -0.42441880274606125,
+        "ur20_shoulder_lift_joint": -1.5279076898858215,
+        "ur20_elbow_joint": 1.5355025526718031,
+        "ur20_wrist_1_joint": -1.7995357236433076,
+        "ur20_wrist_2_joint": -1.4314082568404005,
+        "ur20_wrist_3_joint": -0.5128766163710292,
+        "nex10_joint_1": -0.0017870265378781265,
+        "nex10_joint_2": -0.3588944963571955,
+        "nex10_joint_3": -0.7458105616208428,
+        "nex10_joint_4": -0.0033010351324694828,
+        "nex10_joint_5": 0.08678247624570783,
+        "nex10_joint_6": 0.08577727381815137
+      }
+    },
+    {
+      "time": 20,
+      "label": "17",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": -0.42441880274606125,
+        "ur20_shoulder_lift_joint": -1.5279076898858215,
+        "ur20_elbow_joint": 1.4434706859710784,
+        "ur20_wrist_1_joint": -1.523440123541125,
+        "ur20_wrist_2_joint": -2.0747378104765395,
+        "ur20_wrist_3_joint": -0.14921671591282562,
+        "nex10_joint_1": -1.4260471772267658,
+        "nex10_joint_2": 0.5477608635791928,
+        "nex10_joint_3": 0.5480462914289923,
+        "nex10_joint_4": 1.307681488905365,
+        "nex10_joint_5": 0.8802222590636078,
+        "nex10_joint_6": 0.08577727381815137
+      }
+    },
+    {
+      "time": 21,
+      "label": "18",
+      "stop": false,
+      "positions": {
+        "ur20_shoulder_pan_joint": -0.42441880274606125,
+        "ur20_shoulder_lift_joint": -1.5279076898858215,
+        "ur20_elbow_joint": 1.6731035960884206,
+        "ur20_wrist_1_joint": -1.523440123541125,
+        "ur20_wrist_2_joint": -2.0747378104765395,
+        "ur20_wrist_3_joint": 0.7737824909012387,
+        "nex10_joint_1": -0.3583579833364837,
+        "nex10_joint_2": 0.20029922094662522,
+        "nex10_joint_3": 0.30904195999213196,
+        "nex10_joint_4": -0.9233466841964316,
+        "nex10_joint_5": 0.5354378264117418,
+        "nex10_joint_6": 1.1910531874957886
+      }
+    }
+  ]
+}

@@ -86,6 +86,53 @@ create a new project from live metadata; mismatched scenes are rejected.
 
 ## Standalone playback
 
+### Check velocity and acceleration limits
+
+In the sourced container, check a compiled playback file with the same speed
+factor you intend to play it at:
+
+```zsh
+ros2 run rgt_choreography check_playback FILE --speed 1.0
+```
+
+The checker reads the installed `ur_bringup` and `ynx_bringup` joint limit YAML,
+using the configured values before the Servo scaling workaround. It finds the
+peaks over each complete cubic and reports the worst violation for each joint
+and quantity, with the segment and timestamp in the file. Exit codes are `0`
+for within limits, `1` for an exceeded limit and `2` for an input error, such
+as a velocity jump with undefined acceleration. No ROS nodes need to be running.
+
+The result covers the authored curve. Homing, first-pose moves, other hooks,
+collisions and controller behavior are outside the check.
+
+### Direct playback with custom hooks
+
+With the UR20 and NEX10 trajectory controllers already running, use
+`ros2 run rgt_choreography play_simple FILE`. It reads compiled playback JSON
+and sends both controllers goals with a common start time. It uses the same
+action endpoints for mock and physical hardware, with no scene or hardware
+preflight. Start both robots at the file's initial pose before sending a timed
+trajectory, or move them there in the before hook.
+
+To customize the sequence, pass `--hooks /absolute/path/to/hooks.py`. Define
+either or both functions in that file. By default there is no setup or cleanup
+motion. The after hook runs only after both controllers report success.
+
+```python
+def before_playback(node, playback):
+    node.get_logger().info('Starting playback')
+    # Add setup here, such as a Home service call or first-pose move.
+    # For asynchronous ROS calls, spin the node until the operation finishes.
+
+def after_playback(node, playback):
+    node.get_logger().info('Both controllers completed playback')
+    # Add any return-to-home motion here.
+```
+
+`node` is the running `rclpy` node and `playback` is the decoded JSON. Pass
+`--speed FACTOR` to scale the file's timing. Controller rejection or failure
+ends the run and requests cancellation of any remaining goal.
+
 ### Existing UR20 and NEX10 mock launches
 
 Run these in separate sourced `ros2_jazzy` terminals. The script arguments select

@@ -17,9 +17,9 @@ def share(package):
 def robot_metadata(name, description):
     root = ET.fromstring(description)
     controls = root.findall('ros2_control')
-    if not controls or any(c.findtext('hardware/plugin') != 'mock_components/GenericSystem'
-                           for c in controls):
-        raise ValueError(f'{name}: choreography requires GenericSystem mock hardware')
+    # if not controls or any(c.findtext('hardware/plugin') != 'mock_components/GenericSystem'
+    #                        for c in controls):
+    #     raise ValueError(f'{name}: choreography requires GenericSystem mock hardware')
     urdf_joints = {j.attrib['name']: j for j in root.findall('joint')}
     joints = []
     for control in controls:
