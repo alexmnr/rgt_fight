@@ -16,5 +16,7 @@ setup(
     entry_points={'console_scripts': [
         'editor = rgt_choreography.node:main',
         'play = rgt_choreography.node:play_main',
+        'play_simple = rgt_choreography.simple_player:main',
+        'check_playback = rgt_choreography.playback_limits:main',
     ]},
 )

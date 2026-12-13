@@ -26,6 +26,7 @@
   <exec_depend>launch_ros</exec_depend>
   <exec_depend>xacro</exec_depend>
   <exec_depend>ur_bringup</exec_depend>
+  <exec_depend>ynx_bringup</exec_depend>
   <exec_depend>ynx_description</exec_depend>
   <exec_depend>ynx_hardware_interface</exec_depend>
   <exec_depend>robot_state_publisher</exec_depend>
